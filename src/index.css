@@ -11,15 +11,15 @@ https://www.softr.io/tools/svg-wave-generator
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    --main-color:#FAAE17;
-    --background-color:#1C1E29;
-    --second-background-color:#070808cc;
-    --primiary-color :#f2f2f2;
+    --main-color:#FF6B9C;              /* primary accent: pinkish */
+    --background-color:#0e1018;        /* deep neutral background */
+    --second-background-color:#181b2a; /* cards / sections */
+    --primiary-color :#f5f5f7;         /* light text */
 }
 html{
     font-size: 15px;
     font-family: Verdana;
-    background-color: var(--background-color);
+    background: radial-gradient(circle at top left, #26293b 0, #141624 40%, #070811 100%);
 }
 .btn{
     cursor: pointer;
@@ -110,7 +110,7 @@ textarea{
     background-color: #f2f2f2;
 }
 .container{
-    background-color: var(--background-color);
+    background: linear-gradient(145deg, #151726 0%, #0d0f1a 40%, #05060d 100%);
     height: 100vh;
 }
 
@@ -124,16 +124,17 @@ Header Section Designing...
 ============================================================*/
 .headerContainer{
     display: flex;
-    border: 1px solid white;
     justify-content: space-between;
     align-items: center;
     position: sticky;
     width: 100%;
-    padding: 1.3rem 1.5rem;
+    padding: 1rem 1.8rem;
     top: 0%;
     z-index: 100;
     top: 0%;
     background-color: var(--background-color);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
 }
 .headerImage{
     display: flex;
@@ -143,10 +144,12 @@ Header Section Designing...
 }
 .headerp{
     text-decoration: none;
-    font-size: 1.5rem;
+    font-size: 1.4rem;
     margin-left: 1rem;
     font-weight: bold;
     color: var(--main-color);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
 }
 .headerlogo{
     height: 2.7rem;
@@ -181,26 +184,35 @@ Home Page Designing...
 
 ============================================================*/
 .landingContainer{
-    display: grid;
-    place-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
     z-index: 10;
+    padding: 3rem 1.5rem;
 }
 .landingInfo p{
     color: var(--primiary-color);
-    font-size: 1.2rem;
+    font-size: 1.25rem;
+    max-width: 32rem;
+    margin: 0 auto;
 }
 .landingInfo h1{
-    font-size: 7rem;
-    color: var(--main-color);
-    -webkit-text-stroke: 2px #1C1E29;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    color: #fff;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+    position: relative;
+    z-index: 10;
 }
 .landingInfo{
     z-index: 10;
-    text-align:center ;
+    text-align:center;
 }
 @media (max-width:600px) {
     .landingInfo h1{
-        font-size: 3rem;
+        font-size: 2.6rem;
     }
 }
 @media (max-width:500px) {
@@ -329,7 +341,7 @@ Footer page section Designing...
     background-size: 180rem;
     background-repeat: repeat no-repeat;
     background-position: 27vw bottom;
-    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1200 80' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M0 13L33 11C82 8 133 8 200 17C267 26 333 40 400 42C467 44 533 35 600 24C667 13 733 0 800 0C867 0 933 13 1000 17C1067 22 1133 17 1167 15L1200 13V80H1167C1133 80 1067 80 1000 80C933 80 867 80 800 80C733 80 667 80 600 80C533 80 467 80 400 80C333 80 267 80 200 80C133 80 67 80 33 80H0V22.332Z' fill='%23faae17'/></svg>");
+    background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1200 80' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M0 13L33 11C82 8 133 8 200 17C267 26 333 40 400 42C467 44 533 35 600 24C667 13 733 0 800 0C867 0 933 13 1000 17C1067 22 1133 17 1167 15L1200 13V80H1167C1133 80 1067 80 1000 80C933 80 867 80 800 80C733 80 667 80 600 80C533 80 467 80 400 80C333 80 267 80 200 80C133 80 67 80 33 80H0V22.332Z' fill='%23ff6b9c'/></svg>");
   } 
   @media(max-width:850px) {
     .wave-container::before {    
